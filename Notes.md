@@ -1,4 +1,4 @@
-Notes:
+Drew Notes:
 For main issue: 
 In file compose/project.py these funcs seem important:
 * def _get_convergence_plans
